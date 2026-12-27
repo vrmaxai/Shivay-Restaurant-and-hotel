@@ -51,13 +51,13 @@ const CLIENT_CONFIG = {
   logoInitials: "SR",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJUf1oBQATczkRZ-NWhgSaprQ",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Shivay+Restaurant+Chhatikara+Radhakund+Road+Ral+Mathura+Uttar+Pradesh",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
   instagramUrl: "",
   facebookUrl: "",
-  websiteUrl: "",
+  websiteUrl: "https://shivay-table-and-taste.lovable.app/",
   googlePageUrl:
     "https://www.google.com/maps/search/?api=1&query=Shivay+Restaurant+Chhatikara+Radhakund+Road+Ral+Mathura+Uttar+Pradesh",
   agencyName: "VR Max AI",
